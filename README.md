@@ -19,9 +19,6 @@ pi@raspberrypi:~/hax0rpi $ ./hax0rpi
      proceeding. See README (if exist) for more information.
 ```
 
-# Archived
-Migrated to https://gitlab.com/vay3t/hax0rpi
-
 # Why
 I do not like to be filled with tools, so I try to put the least possible
 
@@ -30,7 +27,7 @@ I do not like to be filled with tools, so I try to put the least possible
 ### git clone
 ```
 sudo apt-get install git -y
-git clone https://github.com/vay3t/hax0rpi
+git clone https://github.com/Ships2024/hax0rpi
 cd hax0rpi
 chmod +x hax0rpi
 ./hax0rpi
@@ -42,7 +39,7 @@ sudo reboot
 ### curl
 ```
 sudo apt-get install curl -y
-curl -s https://raw.githubusercontent.com/vay3t/hax0rpi/master/hax0rpi | bash
+curl -s https://raw.githubusercontent.com/Ships2024/hax0rpi/master/hax0rpi | bash
 sudo reboot
 ```
 
